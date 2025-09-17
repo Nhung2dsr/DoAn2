@@ -1,0 +1,126 @@
+<html>
+	<head>
+		<title>Quản trị lo sản phẩm - Thiên đường mĩ phẩm</title>
+		<link rel= "stylesheet" type= "text/css" href= "QuanTriLoaiSP.css"/>
+		<meta name= "viewport" content= "width= device-width, initial-scale= 1.0" />
+		<meta charset = "UTF-8"/>
+		<script src = "jquery-3.7.1.min.js"></script>
+		<script src = "QuanTriLoaiSP.js"></script>
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+	</head>
+	<body onload="renderListLoaiSanPham()" style="background-color: azure;">
+		<div id = "container">
+			<div id = header>
+					<div id = "admin">
+						<h2>ADMIN</h2>
+					</div>
+					<div id = "tieude">
+						<h1>HỆ THỐNG QUẢN TRỊ NỘI DUNG</h1>
+					</div>
+					<div id = "dangxuat">
+						<a href="DangNhapQT.html">
+							<i class="fa fa-power-off" aria-hidden="true"></i>
+							<span class="dangXuat"> Đăng Xuất</span>
+						</a>
+					</div>
+				
+			</div>
+			<div id="main">
+                <div class="pad-main">
+                    <div class="menu">
+                        <nav class="menu_title">
+                            <ul>
+                                <li class="trangchu"><a href="QuanTriNoiDung.html">Trang Chủ</a></li>
+                                <li>
+                                    <a href="#" class="btn-sale">Bán Hàng
+                                        <span class="fa fa-caret-down first"></span>
+                                    </a>
+
+                                    <ul class="show-sale">
+                                        <li><a href="#">Hóa đơn bán</a></li>
+                                        <li><a href="#">Khách Hàng</a></li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    <a href="#" class="btn-nhap">Nhập Hàng 
+                                        <span class="fa fa-caret-down second"></span>
+                                    </a>
+                                    
+                                    <ul class="show-nhap">
+                                        <li><a href="#">Hóa đơn Nhập</a></li>
+                                        <li><a href="#">Hãng Sản Xuất</a></li>
+                                        <li><a href="#">Nhà Cung Cấp</a></li>
+                                    </ul>
+                                </li>
+                                <li><a href="#" class="btn-dm">Danh Mục <span class="fa fa-caret-down thirst"></span></a>
+                                    
+                                    <ul class="show-danhmuc">
+                                        <li><a href="QuanTriSP.html">Sản Phẩm</a></li>
+                                        <li> <a href="#">Chuyên Mục</a></li>
+                                        <li><a href="#">SlideShow</a></li>
+                                        <li><a href="#">Quảng Cáo</a></li>
+                                    </ul>
+                                </li>
+                            </ul>
+                        </nav>
+                        <script >
+                            $('.btn-sale').click(function(){
+                                $('nav ul .show-sale').toggleClass("show");
+                                     $('nav ul .first').toggleClass("rotate");
+                                });
+                                $('.btn-nhap').click(function(){
+                                $('nav ul .show-nhap').toggleClass("show1");
+                                     $('nav ul .second').toggleClass("rotate");
+                                });
+                                $('.btn-dm').click(function(){
+                                $('nav ul .show-danhmuc').toggleClass("show2");
+                                     $('nav ul .thirst').toggleClass("rotate");
+                                });
+								function toggle(source) {
+									var checkboxes = document.querySelectorAll('input[type="checkbox"]');
+									for (var i = 0; i < checkboxes.length; i++) {
+										if (checkboxes[i] != source)
+											checkboxes[i].checked = source.checked;
+									}   
+								}
+							}
+                        </script>
+                    </div>
+                    <div class="content">
+						<div class="title_cnt">
+							<h2>QUẢN LÍ LOẠI SẢN PHẨM</h2>
+						</div>
+						<div class="form-loaisanpham">
+							<h3>Thông tin loại sản phẩm</h3>
+							<label></label>
+							<input id="loaisanphamId" type="hidden">
+							<label>Tên loại sản phẩm</label>
+							<input type="text" id="TenLSP">
+							<span id="TenLSP-error" style="color: red;"></span>
+							<br/>
+							
+							<label>Mô tả</label>
+							<input type="text" id="Mota">
+							<span id="Mota-error" style="color: red;"></span>
+							<br/>
+							<label>&nbsp;</label>
+							<button id="btn" onclick="save()">Thêm mới</button>
+							<button id="btnCapNhat" onclick="capNhatLoaiSanPham()" style="display: none;">Cập nhật</button>
+							<button onclick=" Reset()">Làm mới</button>
+							<br/>
+						</div>
+						<div class="list_sanpham">
+							<h3>Danh sách loại sản phẩm</h3>
+							<table id="loaisanphamlist" width="600" border="1" cellpadding="0" >
+							   
+							</table>
+						</div>
+					</div>
+                </div>
+            </div>
+		</div>
+		<script src="https://cdn.jsdelivr.net/npm/lodash@4.17.21/lodash.min.js"></script>
+		<script src="QuanTriLoaiSP.js"></script>
+	</body>
+</html>

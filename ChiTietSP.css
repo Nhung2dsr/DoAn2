@@ -1,0 +1,597 @@
+body{
+	margin: 0px; 
+	font-family: arial;
+}
+*{
+	box-sizing: border-box;
+}
+#header{
+	width: 100%;
+	height: 268px;
+	background-color: pink;
+}
+
+
+#top{
+	width: 100%;
+	height: 42px;
+	background-color: pink;
+}
+#top-left{
+	width: 60%;
+	height: 100%;
+	float: left;
+	display: none;
+}
+#top-right{
+	width: 40%;
+	height: 100%;
+	float: right;
+	text-align: right;
+}
+#banner{
+	width: 100%;
+	height:	178px;
+	background-color: white;
+	padding-top: 50px;
+}
+#banner-content{
+	width: 80%; 
+	height: 78px; 
+	margin: auto
+}	
+#menu{
+	width: 100%;
+	height: 50px;
+	background-color: pink;
+	position: relative;	
+	z-index: 1000;
+	display: none;
+}
+#logo{
+	width: 20%;
+	height: 78px;
+	float: left;
+}
+#Hotline{
+	width: 20%; 
+	height: 78px; 
+	float: left;
+	display: none;
+}
+#vanchuyen{
+	width: 20%; 
+	height: 78px; 
+	float: left;
+	display: none;
+}
+#quatang{
+	width: 20%; 
+	height: 78px; 
+	float: left;
+	display: none;
+}
+#giohang{
+	width: 20%; 
+	height: 78px; 
+	float: left;
+}
+.photo{
+		margin-top: 13px; 
+		margin-left: 10px; 
+		float: left;
+}
+.info{
+	margin-top: 24px; 
+	margin-right: 5px; 
+	float: right; 
+	width: 160px; 
+	line-height: 20px;
+}
+#container{
+	width: 100%;											
+	min-height: 500px;
+	background-color: white;
+}
+#wrapper{
+	width: 80%;
+	margin: 10px auto;
+	min-height: 500px;
+	line-height: 36px;
+}
+	#sub_menu{
+		height: 42px;
+		background-color: white;
+		margin-top: 0px;
+	}
+	#chitiet {
+		width: 100%;
+		min-height: 500px;
+	}
+	
+.main_row{
+    padding-left: 7.5px;
+    padding-right: 7.5px;
+    position: relative;
+    width: 100%;
+    flex: 0 0 80%;
+    max-width: 100%;
+}
+
+.row_img{
+    width: 50%px;
+    padding-left: 7.5px;
+    padding-right: 7.5px;
+	float: left;
+    max-width: 50%;
+    position: relative;
+    
+}
+#imgBox {
+    position: relative;
+    display: block;
+	width: 100%;
+}
+.thumb{
+	list-style: none;
+    margin-top: 10px !important;
+    display: flex;
+    padding: 10px;
+}
+#control{
+	position: absolute;
+	top: 50%;
+	width: 100%;
+	display: flex;
+	justify-content: space-between;
+	transform: translateY(-50%);
+	padding: 0 20px;
+	box-sizing: border-box;
+}
+#next{
+	margin-right: 15px;
+}
+#control img{
+	width: 25px;
+    height: 25px;
+    cursor: pointer;
+    opacity: 0.3;
+    transition: opacity 0.3s ease;
+}
+#control img:hover {
+	opacity: 1;
+}
+
+.row_content{
+    padding-right: 7.5px;
+    max-width: 50%;
+    position: relative;
+    width: 50%;
+	float: right;
+}
+.product__detail--title {
+    font-size: 24px;
+    padding: 0px 0;
+    line-height: 32px;
+    margin-bottom: 0;
+    order: 1;
+    width: 100%;
+    margin: 0;
+}
+h1 {
+    display: block;
+    font-size: 20px;
+    font-weight: bold;
+}
+.product__detail--sku {
+    order: 2;
+    width: 100%;
+}
+p {
+    margin-top: 0;
+    margin-bottom: 1rem;
+}
+p {
+    display: block;
+    margin-block-start: 1em;
+    margin-block-end: 1em;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+}
+.product__detail--short--des {
+    order: 3;
+    margin-top: 10px;
+}
+.product__detail--short--des p {
+    margin-bottom: 5px;
+}
+.product__detail--short--des * {
+    font-family: "Nunito", "Helvetica Neue", Helvetica, Arial, sans-serif !important;
+}
+b, strong {
+    font-weight: bolder;
+}
+.product__detail--price {
+    border-radius: 4px;
+    order: 2;
+    width: 100%;
+}
+.product__detail--price .price.has-discount {
+    color: #ff424e;
+}
+.product__detail--price .price {
+    color: #129fd8;
+    font-weight: 700;
+    font-size: 28px;
+    line-height: 40px;
+    margin-right: 8px;
+}
+.product__detail--price del {
+    color: #808089;
+    text-decoration: line-through;
+    font-size: 20px;
+    line-height: 20px;
+}
+
+.product__detail--price .weight {
+    color: #787878;
+    font-size: 13px;
+    line-height: 20px;
+    margin: 0;
+}
+.product__detail--quantity {
+    margin-top: 10px;
+}
+
+
+
+.product__detail--quantity .quantity_wrap .quantity {
+    /*font-size: 16px;*/
+    text-align: center;
+    width: 50px;
+    height: 32px;
+    border: 1px solid #e6e6e6;
+	
+}
+
+.product__detail--quantity span {
+    margin-bottom: 0;
+    margin-right: 10px;
+    font-weight: 700;
+}
+.product__detail--action {
+    margin-top: 20px;
+}
+.product__detail--action button {
+    padding: 9px 50px;
+    font-size: 18px;
+    background: #FF6564;
+    text-align: center;
+    border-radius: 10px;
+    border: 0;
+    color: #fff;
+    width: 300px;
+	cursor: pointer;
+	margin-left: 150px;
+}
+
+/* product_content */
+.product-ifo{
+    width: 100%;
+	float: left;
+	margin-top: 20px;
+	margin-bottom: 20px;
+	min-height: 1000px;
+}
+.information{
+	float: left;
+	width: 100%;
+}
+.img{
+	text-align: center;
+}
+
+#footer{
+	width: 100%;
+	height: 430px;
+	background-color: pink;
+	padding-top: 10px;
+	clear: both;
+}
+#fto{
+	width: 95%;
+	height: 100%;
+	margin: auto;
+}
+#footer-info{
+	height: 100%;
+	width: 40%;
+	float: left;
+	color: black;
+	display: none;
+}
+#footer-map{
+	width: 60%;
+	height: 100%;
+	float: right;
+}
+
+
+#menu ul ul{				 /*định dạng cho list*/
+	display: none;
+	margin: 0px;
+	padding: 0px;
+	list-style: none; }
+#menu li:hover{		 		/* des cho thanh tabbar */
+	position: relative;
+	background-color: #FF6564; }
+#menu li:hover ul{ 			/* */
+	display: block;
+	position: absolute;
+	top: 50px; 	/* =height of menu */
+	left: 0px; }
+#menu li li{				/*định dạng cho thanh li li xổ xuống*/
+	width: 250px;
+	border-bottom: 1px solid #CCC;
+	background-color: #EFEFEF;
+	line-height: 38px;
+	padding-left: 15px; }
+#menu li li a{ 				/*định dạng cho chữ của li li*/
+	text-decoration: none;
+	color: #333;
+	display: block; }
+#menu li li a:hover{		/*color của li li a khi con trỏ chỉ vào*/
+	color: #FFF; }
+
+[class*= "col-"]{
+	float: left;
+	padding: 15px;
+	min-height: 200px;
+	width: 100%;
+}
+@media only screen and (max-width: 768px){ /*mobile*/
+	
+	#top-right{
+		width: 100%;
+	}
+	#giohang{ 
+		float: right;
+	}
+	#logo{
+		width:40%; 
+	}
+	.col-t-1{width: 8.33%;}
+	.col-t-2{width: 16.66%;}
+	.col-t-3{width: 25%;}
+	.col-t-4{width: 33.33%;}
+	.col-t-5{width: 41.66%;}
+	.col-t-6{width: 50%;}
+	.col-t-7{width: 58.33%;}
+	.col-t-8{width: 66.66%;}
+	.col-t-9{width: 75%;}
+	.col-t-10{width: 83.33%;}
+	.col-t-11{width: 91.66%;}
+	.col-t-12{width: 100%;}
+	.row_img{
+		display: none;
+	}
+	.row_content{
+		max-width: 100%;
+		width: 100%;
+		display: block;
+	}
+	
+	.product-ifo {
+        padding: 0 10px;
+    }
+
+    .product-ifo h1 {
+        font-size: 18px;
+        width: 100%;
+    }
+
+    .product-ifo span,
+    .product-ifo ol {
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+    .product-ifo .img img {
+        max-width: 100%;
+        height: auto;
+    }
+	.product__detail--action button {
+		padding: 9px 50px;
+		font-size: 14px;
+		background: #FF6564;
+		text-align: center;
+		border-radius: 10px;
+		border: 0;
+		color: #fff;
+		width: 300px;
+		cursor: pointer;
+		margin-left: 50px;
+	}
+	#footer-map{
+		display: block;
+		width: 100%;
+		height: 100%;
+	}
+}
+@media only screen and (min-width: 768px){ /*tablet*/
+	#menu{
+		display: block;
+	}
+	
+	#giohang{ 
+		float: right;
+	}
+	#logo{
+		width:40%; 
+	}
+	.col-s-1{width: 8.33%;}
+	.col-s-2{width: 16.66%;}
+	.col-s-3{width: 25%;}
+	.col-s-4{width: 33.33%;}
+	.col-s-5{width: 41.66%;}
+	.col-s-6{width: 50%;}
+	.col-s-7{width: 58.33%;}
+	.col-s-8{width: 66.66%;}
+	.col-s-9{width: 75%;}
+	.col-s-10{width: 83.33%;}
+	.col-s-11{width: 91.66%;}
+	.col-s-12{width: 100%;}
+	.row_img{
+		display: none;
+	}
+	.row_content{
+		max-width: 100%;
+		width: 100%;
+		display: block;
+	}
+	
+	.product-ifo {
+        padding: 0 20px;
+    }
+
+    .product-ifo h1 {
+        font-size: 20px;
+    }
+
+    .product-ifo span,
+    .product-ifo ol {
+        font-size: 15px;
+    }
+
+    .product-ifo .img img {
+        max-width: 100%;
+        height: auto;
+    }
+
+	.product__detail--action button {
+		padding: 9px 50px;
+		font-size: 14px;
+		background: #FF6564;
+		text-align: center;
+		border-radius: 10px;
+		border: 0;
+		color: #fff;
+		width: 300px;
+		cursor: pointer;
+		margin-left: 100px;
+	}
+	#footer-info{
+		display: none;
+	}
+	#footer-map{
+		display: block;
+		width: 100%;
+		height: 100%;
+	}
+}
+@media only screen and (min-width: 1024px){ /*laptop+PC*/
+	#hotline{
+		display: block;
+	}
+	#vanchuyen{
+		display: block;
+	}
+	#quatang{
+		display: block;
+	}
+	#top-left{
+		display: block;
+	}
+	#logo{
+		width:20%; 
+	}
+	.col-m-1{width: 8.33%;}
+	.col-m-2{width: 16.66%;}
+	.col-m-3{width: 25%;}
+	.col-m-4{width: 33.33%;}
+	.col-m-5{width: 41.66%;}
+	.col-m-6{width: 50%;}
+	.col-m-7{width: 58.33%;}
+	.col-m-8{width: 66.66%;}
+	.col-m-9{width: 75%;}
+	.col-m-10{width: 83.33%;}
+	.col-m-11{width: 91.66%;}
+	.col-m-12{width: 100%;}
+	
+	.row_img{
+    width: 50%px;
+    padding-left: 7.5px;
+    padding-right: 7.5px;
+	float: left;
+    max-width: 50%;
+    position: relative;
+	display: block;
+    }
+	.row_content{
+    padding-right: 7.5px;
+    max-width: 50%;
+    position: relative;
+    width: 50%;
+	float: right;
+	display: block;
+	}
+	
+	
+	
+	#footer-info{
+		display: block;
+		width: 40%;
+		float: left;
+	}
+	#footer-map{
+		display: block;
+		float: right;
+		width: 60%;
+	}
+}
+@media only screen and (min-width: 1280px){ /*TV+big screen devices*/
+	.col-x-1{width: 8.33%;}
+	.col-x-2{width: 16.66%;}
+	.col-x-3{width: 25%;}
+	.col-x-4{width: 33.33%;}
+	.col-x-5{width: 41.66%;}
+	.col-x-6{width: 50%;}
+	.col-x-7{width: 58.33%;}
+	.col-x-8{width: 66.66%;}
+	.col-x-9{width: 75%;}
+	.col-x-10{width: 83.33%;}
+	.col-x-11{width: 91.66%;}
+	.col-x-12{width: 100%;}
+	
+	.row_img{
+    width: 50%px;
+    padding-left: 7.5px;
+    padding-right: 7.5px;
+	float: left;
+    max-width: 50%;
+    position: relative;
+	display: block;
+    }
+	.row_content{
+    padding-right: 7.5px;
+    max-width: 50%;
+    position: relative;
+    width: 50%;
+	float: right;
+	display: block;
+	}
+	
+	
+	#footer-info{
+		display: block;
+		width: 40%;
+		float: left;
+	}
+	#footer-map{
+		display: block;
+		float: right;
+		width: 60%;
+	}
+}
+
+

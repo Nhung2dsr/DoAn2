@@ -1,0 +1,167 @@
+<html>
+	<head>
+		<title>2! Cool Beauty - Thiên đường mĩ phẩm</title>
+		<link rel= "stylesheet" type= "text/css" href= "cart.css"/>
+		<meta name= "viewport" content= "width= device-width, initial-scale= 1.0" />
+		<meta charset = "UTF-8"/>
+		<script src= "jquery-3.7.1.min.js"> </script>
+		<script src= "cart.js"> </script>
+		<!--<script>
+			$(document).ready(function(){
+				var data = localStorage.getItem("orderDetails"); //lấy sp từ localStorage
+				data = JSON.parse(data); //chuyển về dạng json
+				
+				$("#cart").text("Giỏ hàng ("+ data.length +")"); //lấy về số lượng
+				
+				var content = "";
+				
+				for(i=0; i< data.length; i++){			//với mỗi sp tạo 1 dòng sp		
+					var item = `<div class="order-item"> 
+						<div class="order-photo"><img src='${data[i].photo}' /></div>
+						<div class="order-name">${data[i].name}</div>
+						<div class="order-price">${data[i].price}</div>
+						<div class="order-action">
+							<input type="button" value="Xóa" />
+						</div>
+					</div>`		// dấu ` kiểu gom đống class
+					content += item;
+				}
+
+				$("#wrapper").html(content);	//gán nội dung vào div content
+			});
+		</script> -->
+	</head>
+	<body>
+		<div id = "header">
+			<div id = "top">
+				<div id="top-content" style = "width: 80%; margin: auto">
+					<div id = "top-left">
+						<span style ="margin-right: 20px; line-height: 50px"> Hotline: <b> 1900 1008 </b> </span>
+						<span>Địa chỉ: Số 72, Đinh Tiên Hoàng, Ninh Khánh, Hoa Lư, Ninh Bình</span>
+					</div>
+					<div id = "top-right">
+						<a style="line-height: 50px" href = "login.html">Đăng nhập </a> hoặc 
+						<a href = "signup.html">Đăng ký </a>
+					</div>
+				</div>
+			</div>	
+			<div id = "banner">
+				<div id = "banner-content">
+					<div id = "logo" >
+						<img src = "logo.jpg" style = "width:100%; height: 78px"/>
+					</div>
+					<div id = "Hotline">
+						<img class = "photo" src = "hotline.jpg"/>
+						<div class = "info">
+							<span><b>Hỗ trợ Online 24/24</b></span> </br>
+							<span>Hotline: 1900 1008</span> 
+						</div>
+					</div >
+					<div id = "vanchuyen">
+						<img class = "photo" src = "oto.jpg"/>
+						<div class = "info">
+							<span><b>Miễn phí vận chuyển</b></span> </br>
+							<span>Khu vực Hoa Lư</span>
+						</div>
+					</div>
+				
+					<div id = "quatang">
+						<img class = "photo" src = "qua.jpg"/>
+						<div class = "info">
+							<span><b>Quà tặng hấp dẫn</b></span> </br>
+							<span>Mua là có quà</span>
+						</div>
+					</div>
+					<div id = "giohang">
+						
+						<a id = "cart" href="cart.html" style = "height: 40px; width: 150px; background-color: pink; color: black; display: block; 
+						line-height: 40px; text-align: center; text-decoration: none; margin-top: 19px; float: right; border-radius: 10px"> Giỏ hàng (0) </a>	
+						
+					</div>
+				</div>
+				
+			</div>
+			<div id = "menu">
+					<div style = "width: 80%; height: 100%; margin: auto">
+						<ul style ="margin: 0px; padding: 0px; list-style: none">
+							<li style = "float: left"><a href= "index.html" style = "display: block; line-height: 50px; color: black; text-decoration: none; background-color:#FF6564; padding: 0px 20px; text-align: center"> Trang chủ </a></li> <!-- padding: trên dưới-trái phải; trên-phải-dưới-trái-->
+							<li style = "float: left"><a href= "#" style = "display: block; line-height: 50px; text-decoration: none; color: black; padding: 0px 20px; text-align: center"> Sản phẩm </a>
+								<ul>
+									<li><a href= "#">Chăm sóc da mặt</a></li>
+									<li><a href= "sanpham.html">Trang điểm</a></li>
+									<li><a href= "#">Nước hoa</a></li>
+									<li><a href= "#">Bộ sản phẩm làm đẹp</a></li>
+									<li><a href= "#">Chăm sóc cơ thể</a></li>
+																
+								</ul>
+							</li>
+							<li style = "float: left"><a href= "#" style = "display: block; line-height: 50px; text-decoration: none; color: black; padding: 0px 20px; text-align: center"> Giới thiệu </a>
+								<ul >
+									<li><a href= "#">Hệ thống cửa hàng</a></li>
+									<li><a href= "#">Câu hỏi thường gặp</a></li>								
+								</ul>
+							</li>
+							<li style = "float: left"><a href= "#" style = "display: block; line-height: 50px; text-decoration: none; color: black; padding: 0px 20px; text-align: center"> Tin tức </a>
+								<ul >
+									<li><a href= "#">Nắm bắt xu hướng trang điểm</a></li>
+									<li><a href= "#">Hiện tượng mới của mĩ phẩm</a></li>
+									<li><a href= "#">Chăm sóc da hiệu quả</a></li>
+									<li><a href= "#">Đẹp hơn mỗi ngày</a></li>
+									<li><a href= "#">Sống khỏe, sống đẹp</a></li>
+																
+								</ul>
+							</li>
+							<li style = "float: left"><a href= "#" style = "display: block; line-height: 50px; text-decoration: none; color: black; padding: 0px 20px; text-align: center"> Liên hệ </a></li>
+							<li style = "float: left"><a href= "#" style = "display: block; line-height: 50px; text-decoration: none; color: black; padding: 0px 20px; text-align: center"> Khuyến mại</a></li>
+						</ul>	
+					</div>
+			</div>
+		</div>
+		<div id = "container">
+			<div id = "wrapper"> 
+				<div id="sub_menu">
+					<a href="index.html" style="text-decoration: none; color: black;" target="_self">Trang chủ</a>
+					<span>/</span>
+					<span style="color: #FF6564;" class="gh">Giỏ hàng</span>					
+				</div>
+				<div class = "donhang">
+				</div>
+				<div class = "luachon">
+					<a href="index.html">
+						<button style="padding: 10px 20px; background-color: #FF6564; color: white; border: none; border-radius: 10px; cursor: pointer;">
+							← Tiếp tục mua hàng
+						</button>
+					</a>
+						<button id = "btnCheckout"style="padding: 10px 20px; background-color: #FF6564; color: white; border: none; border-radius: 10px; cursor: pointer;">
+							Tiến hành đặt hàng →
+						</button>
+					
+				</div>
+			</div>
+			
+			
+		
+		
+		</div> 
+		<div id = "footer">
+			<div class= "col-s-12 col-m-12 col-x-12">
+				<div id = "fto">  
+					<div id = "footer-info">
+						<h2>LIÊN HỆ VỚI CHÚNG TÔI</h2>
+						<h3>Địa chỉ: Đinh Tiên Hoàng, Ninh Khánh, Hoa Lư, Ninh Bình</h3>
+						<h3>Email: CoolBeauty@gmail.com</h3>
+						<h3>Số điện thoại: 0917.648.208</h3>
+						<h3>Website: coolbeauty.vn</h3>
+						<h3>Fanpage: 2!Cool Beauty</h3>
+						<h3>Youtube: 2!Cool Beauty </h3>
+						<h3>Zalo: 2!Cool Beauty</h3>
+						<h3>TikTok: 2!Cool Beauty</h3>
+					</div>
+					<div id = "footer-map">
+						<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2646.482130174464!2d105.96806988155183!3d20.271649294234503!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31367758eb1c44a1%3A0xd689d053f1734882!2zxJBpbmggVGnDqm4gSG_DoG5nLCBIb2EgTMawLCBOaW5oIELDrG5oLCBWaeG7h3QgTmFt!5e0!3m2!1svi!2s!4v1743726390357!5m2!1svi!2s" style="border:0; width: 100%; height: 90%;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+					</div>
+				</div>	
+			</div>
+		</div>
+	</body>
+</html>

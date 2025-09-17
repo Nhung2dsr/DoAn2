@@ -1,0 +1,193 @@
+#header{
+	width: 100%;
+	height: 80px;
+	background-color: pink;
+}
+
+#admin{
+	width: 25%;
+	height: 100%;
+	float: left;
+	text-align: center;
+	
+}
+
+#tieude{
+	width: 50%;
+	height: 100%;
+	float: left;
+	text-align: center;
+}
+
+#dangxuat{
+    width: 25%;
+	height: 100%;
+	float: right;
+    font-size: 18pt;
+	text-align: center;
+	padding-top: 20px;
+	font-weight: bold;
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+.fa-power-off::before {
+    content: "\f0d8";
+}
+
+
+#main{
+	padding-top: 50px;
+    min-height: 100px;
+}
+	.pad-main{
+		padding-left: 35px;
+		padding-right: 35px;
+		display: flex;
+	}
+	.menu{
+		width: 300px;
+		display: block;
+	}
+	.menu_title{
+		display: block;
+
+	}
+	ul{
+		padding: 0px;
+		margin: 0px;
+	}
+
+	ul,li{
+		
+		line-height: 60px;
+	}
+	nav ul ul{
+		position: static;
+		display: none;
+	}
+	nav ul .show-sale.show{
+		display: block;
+	}
+	nav ul .show-nhap.show1{
+		display: block;
+	}
+	nav ul .show-danhmuc.show2{
+		display: block;
+	}
+	.main-title.show{
+		left: 0px;
+	  }
+	.menu_title ul li  {
+		border-bottom: 2px solid rgb(0, 0, 0);
+	}
+	.menu_title ul li{
+		background-color: pink;
+		color: black;
+		list-style: none;
+	}
+	nav ul ul li:hover{
+		background-color: orange;
+	}
+	.menu_title ul ul li{
+		background-color: #FF69B4 ;
+	}
+	.menu_title ul li a{
+		padding:10px 20px;
+		color: black;
+
+	}
+	nav ul li{
+		position: relative;
+	}
+	.menu_title ul li a span{
+		margin-left: 150px;
+		transform: translateY(-50%);
+		transition: transform 0.4s;
+
+	}
+	nav ul  li a span{
+		position: absolute;
+		margin-top: 30px;
+		right: 20px;
+		
+	}
+	.fa-caret-down:before {
+		content: "\f0d7";
+	   
+	}
+	nav ul li a span.rotate{
+		transform: translateY(-50%) rotate(-180deg);
+	  }
+	  
+	.content{
+		width: 80%;
+		min-height: 100px;
+		padding-left: 50px;
+	}
+	.title_cnt{
+    display: flex;
+    text-align: center;
+	background-color: pink;
+	}
+	.title_cnt h2{
+    color: black;
+    margin-left: 20px;
+	}
+	button{
+    height: 30px;
+    width: 90px;
+    margin-left: 170px;
+    background-color: #FF69B4;
+    color: white;
+    cursor: pointer;
+    font-weight: 500;
+	border-radius: 10px;
+	}
+	button:hover{
+		background-color:#ff3f61;
+	}
+	.table_cnt{
+    margin-top: 30px;
+	}
+	table{
+    border-collapse: collapse;
+    border: 1px solid black;
+    text-align: center;
+	width: 100%;
+	}
+	}
+	tr{
+		line-height: 30px;
+	}
+	th{
+		background-color: blue;
+		color: white;
+		text-align: center;
+	}
+	.can{
+		text-align: center;
+	}
+	.mau{
+		background-color: rgb(212, 209, 209);
+	}
+	div.form-loaisanpham{
+    width: 1050px;
+    border: 1px solid #ccc;
+    margin: 25px;
+    padding: 20px;
+}
+	div.form-loaisanpham h3{
+		padding: 0px;
+		margin-top: 0px;
+	}
+	div.form-loaisanpham label{
+		width: 150px;
+		float: left;
+	}
+	div.form-loaisanpham input{
+		margin-bottom: 10px;
+		width: 650px;
+		padding: 5px;
+	}

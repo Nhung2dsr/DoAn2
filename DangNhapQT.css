@@ -1,0 +1,36 @@
+form{
+    display: flex;
+    margin-top: 250px;
+    background-color: pink;
+    padding:20px;
+    width: 700px;
+    margin-left: 350px;
+}
+.anh img{
+    height: 250px;
+    width: 250px;
+}
+.content{
+    padding-left: 50px;
+    color: black;
+    line-height: 1.5;
+}
+h1{
+    margin:0px !important;
+}
+input{
+    width: 350px;
+    outline: 0;
+    height: 30px;
+}
+button{
+    width: 100px;
+    height: 30px;
+    border: 1px solid pink;
+	margin-left: 120px;
+}
+button:hover{
+    background-color: #FF6564;
+    color: black;
+    border: 1px solid #FF6564;
+}

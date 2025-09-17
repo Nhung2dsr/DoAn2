@@ -1,0 +1,238 @@
+<html>
+	<head>
+		<title>2! Cool Beauty - Thiên đường mĩ phẩm</title>
+		<link rel= "stylesheet" type= "text/css" href= "deliver.css"/>
+		<meta name= "viewport" content= "width= device-width, initial-scale= 1.0" />
+		<meta charset = "UTF-8"/>
+		<script src= "jquery-3.7.1.min.js"> </script>
+		<script src = "deliver.js"></script>
+		
+	</head>
+	<body>
+		<div id = "header">
+			<div id = "top">
+				<div id="top-content" style = "width: 80%; margin: auto">
+					<div id = "top-left">
+						<span style ="margin-right: 20px; line-height: 50px"> Hotline: <b> 1900 1008 </b> </span>
+						<span>Địa chỉ: Số 72, Đinh Tiên Hoàng, Ninh Khánh, Hoa Lư, Ninh Bình</span>
+					</div>
+					<div id = "top-right">
+						<a style="line-height: 50px" href = "login.html">Đăng nhập </a> hoặc 
+						<a href = "signup.html">Đăng ký </a>
+					</div>
+				</div>
+			</div>	
+			<div id = "banner">
+				<div id = "banner-content">
+					<div id = "logo" >
+						<img src = "logo.jpg" style = "width:100%; height: 78px"/>
+					</div>
+					<div id = "Hotline">
+						<img class = "photo" src = "hotline.jpg"/>
+						<div class = "info">
+							<span><b>Hỗ trợ Online 24/24</b></span> </br>
+							<span>Hotline: 1900 1008</span> 
+						</div>
+					</div >
+					<div id = "vanchuyen">
+						<img class = "photo" src = "oto.jpg"/>
+						<div class = "info">
+							<span><b>Miễn phí vận chuyển</b></span> </br>
+							<span>Khu vực Hoa Lư</span>
+						</div>
+					</div>
+				
+					<div id = "quatang">
+						<img class = "photo" src = "qua.jpg"/>
+						<div class = "info">
+							<span><b>Quà tặng hấp dẫn</b></span> </br>
+							<span>Mua là có quà</span>
+						</div>
+					</div>
+					<div id = "giohang">
+						
+						<a id = "cart" href="cart.html" style = "height: 40px; width: 150px; background-color: pink; color: black; display: block; 
+						line-height: 40px; text-align: center; text-decoration: none; margin-top: 19px; float: right; border-radius: 10px"> Giỏ hàng (0) </a>	
+						
+					</div>
+				</div>
+				
+			</div>
+			<div id = "menu">
+					<div style = "width: 80%; height: 100%; margin: auto">
+						<ul style ="margin: 0px; padding: 0px; list-style: none">
+							<li style = "float: left"><a href= "index.html" style = "display: block; line-height: 50px; color: black; text-decoration: none; background-color:#FF6564; padding: 0px 20px; text-align: center"> Trang chủ </a></li> <!-- padding: trên dưới-trái phải; trên-phải-dưới-trái-->
+							<li style = "float: left"><a href= "#" style = "display: block; line-height: 50px; text-decoration: none; color: black; padding: 0px 20px; text-align: center"> Sản phẩm </a>
+							
+							</li>
+							<li style = "float: left"><a href= "#" style = "display: block; line-height: 50px; text-decoration: none; color: black; padding: 0px 20px; text-align: center"> Giới thiệu </a>
+
+							</li>
+							<li style = "float: left"><a href= "#" style = "display: block; line-height: 50px; text-decoration: none; color: black; padding: 0px 20px; text-align: center"> Tin tức </a>
+								
+							</li>
+							<li style = "float: left"><a href= "#" style = "display: block; line-height: 50px; text-decoration: none; color: black; padding: 0px 20px; text-align: center"> Liên hệ </a></li>
+							<li style = "float: left"><a href= "#" style = "display: block; line-height: 50px; text-decoration: none; color: black; padding: 0px 20px; text-align: center"> Khuyến mại</a></li>
+						</ul>	
+					</div>
+			</div>
+		</div>
+		<div id = "container">
+			<div id = "wrapper"> 
+				<form style = "width: 50%; float: left;">
+				
+					<h2>THÔNG TIN NHẬN HÀNG</h2>
+					<span>Họ và tên người nhận</span><span style = "color: red; ">*</span>: <br/>
+					<input type = "text" minlength= "3" maxlength = "50"required placeholder = "Nhập họ và tên" style = "line-height: 36px; width: 300px"/> <br/>
+					<span>Email</span><span></span>: <br/>
+					<input type = "Email" minlength = "5" maxlength = "50" placeholder = "example@gmail.com" style = "line-height: 36px; width: 300px"/> <br/>
+					<span>Số điện thoại</span><span style = "color: red; ">*</span>: <br/>
+					<input type = "tell" pattern = "^\d{10}$" minlength = "3" maxlength = "15" required placeholder = "0000.000.000" style = "line-height: 36px; width: 300px"/> <br/>
+					<span>Địa chỉ</span><span style = "color: red; ">*</span>: <br/>
+					
+					<select style = "height: 36px; width: 140px ">
+						<option>Hà Nội</option>
+						<option>Hưng Yên</option>
+						<option selected>Ninh Bình</option>
+						<option>Hải Dương</option>
+						<option>Nam Định</option>					
+					</select>
+					<select style = "height: 36px; width: 160px ">
+						<option selected>Thành phố Hoa Lư</option>
+						<option>Gia Viễn</option>
+						<option>Kim Sơn</option>
+						<option>Yên Khánh</option>
+						<option>Nho Quan</option>					
+					</select>
+					<select style = "height: 36px; width: 150px ">
+						<option selected>Ninh Mỹ</option>
+						<option>Ninh Khánh</option>
+						<option>Vân Giang</option>
+						<option>Lương Văn Tụy</option>
+						<option>Trần Hưng Đạo</option>					
+					</select>
+					<br />
+					<input type = "text" required placeholder = "Số nhà/Đường/Khu phố" style = "line-height: 36px; width: 460px; margin-top: 10px"/> <br/>				
+					<br/> 
+					<input id = "chkAgree" type = "checkbox" />
+					<label for = "chkAgree">Tôi đồng ý với chính sách vận chuyển của công ty</label>
+					<br/>
+					<br/>
+					<input type = "submit" value = "ĐẶT HÀNG" style ="border: 0px;margin-left: 100px; height: 40px; background-color: pink; color: black; cursor: pointer; width: 200px"/>
+				</form>
+				
+				
+				
+				<div class="slidebar">
+					<div class="slidebar-content">
+						<div class="order-summary">
+							<div class="order-summary-sections">
+								<div class="product-list" data-order-summary-section="line-items">
+									<table class="product-table">
+										<thead>
+											<tr>
+												<th scope="col"><span class="visually-hidden">Hình ảnh</span></th>
+												<th scope="col"><span class="visually-hidden">Mô tả</span></th>
+												<th scope="col"><span class="visually-hidden">Số lượng</span></th>
+												<th scope="col"><span class="visually-hidden">Giá</span></th>
+											</tr>
+										</thead>
+										<tbody id="productCart">
+										   
+										</tbody>
+									</table>
+								</div>
+								<div class="discount">
+									<div class="coupon-box"></div>
+									<form id="form_discount_add" accept-charset="UTF-8" method="post">
+										<input name="utf8" type="hidden" value="✓">
+										<div class="fieldset">
+											<div class="field  ">
+												<div class="field-input-btn-wrapper">
+													<div class="field-input-wrapper">
+														<label class="field-label" for="discount.code">Mã giảm giá</label>
+														<input placeholder="Mã giảm giá" class="field-input" size="30" type="text" id="discount.code" name="discount.code" value="">
+													</div>
+													<button type="submit"
+														class="field-input-btn btn btn-default btn-disabled">
+														<span class="btn-content">Sử dụng</span>
+														<i class="btn-spinner icon icon-button-spinner"></i>
+													</button>
+												</div>
+
+											</div>
+										</div>
+									</form>
+								</div>
+								<div class="payment-lines">
+									<table class="total-line-table">
+										<thead>
+											<tr>
+												<th scope="col"><span class="visually-hidden">Mô tả</span></th>
+												<th scope="col"><span class="visually-hidden">Giá</span></th>
+											</tr>
+										</thead>
+										<tbody>
+											<tr class="total-line total-line-subtotal">
+												<td class="total-line-name">Tạm tính</td>
+												<td class="total-line-price">
+													<span class="order-summary-emphasis"
+														data-checkout-subtotal-price-target="19900000" id="sumTT">    
+													</span>
+												</td>
+											</tr>
+											<tr class="total-line total-line-shipping">
+												<td class="total-line-name">Phí vận chuyển</td>
+												<td class="total-line-price">
+													<span class="order-summary-emphasis"> —</span>
+												</td>
+											</tr>
+										</tbody>
+										<tfoot class="total-line-table-footer">
+											<tr class="total-line">
+												<td class="total-line-name payment-due-label">
+													<span class="payment-due-label-total">Tổng cộng</span>
+												</td>
+												<td class="total-line-name payment-due">
+													<span class="payment-due-currency">VND</span>
+													<span class="payment-due-price" id="sum">
+													</span>
+													<span class="checkout_version" display:none=""
+														data_checkout_version="18">
+													</span>
+												</td>
+											</tr>
+										</tfoot>
+									</table>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+			
+		
+		
+		</div> 
+		<div id = "footer">
+			<div class= "col-s-12 col-m-12 col-x-12">
+				<div id = "fto">  
+					<div id = "footer-info">
+						<h2>LIÊN HỆ VỚI CHÚNG TÔI</h2>
+						<h3>Địa chỉ: Đinh Tiên Hoàng, Ninh Khánh, Hoa Lư, Ninh Bình</h3>
+						<h3>Email: CoolBeauty@gmail.com</h3>
+						<h3>Số điện thoại: 0917.648.208</h3>
+						<h3>Website: coolbeauty.vn</h3>
+						<h3>Fanpage: 2!Cool Beauty</h3>
+						<h3>Youtube: 2!Cool Beauty </h3>
+						<h3>Zalo: 2!Cool Beauty</h3>
+						<h3>TikTok: 2!Cool Beauty</h3>
+					</div>
+					<div id = "footer-map">
+						<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2646.482130174464!2d105.96806988155183!3d20.271649294234503!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31367758eb1c44a1%3A0xd689d053f1734882!2zxJBpbmggVGnDqm4gSG_DoG5nLCBIb2EgTMawLCBOaW5oIELDrG5oLCBWaeG7h3QgTmFt!5e0!3m2!1svi!2s!4v1743726390357!5m2!1svi!2s" style="border:0; width: 100%; height: 90%;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+					</div>
+				</div>	
+			</div>
+		</div>
+	</body>
+</html>
